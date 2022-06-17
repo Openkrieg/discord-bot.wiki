@@ -59,7 +59,8 @@ You can either [install PowerShell on Linux](https://docs.microsoft.com/en-us/po
 In order to invite the bot, go back to the Discord developer portal page, then follow these steps:
 1. Click "OAuth2" on the left side.
 2. Click on "URL Generator" on the left side.
-3. Check "applications.commands".
-4. Click "Copy".
+3. Check "bot".
+4. Check "applications.commands".
+5. Click "Copy".
 
 You can then paste that link into your browser and invite the bot to any servers you own.
