@@ -53,3 +53,13 @@ Right-click the `run.ps1` file in the main directory and hit "Run with PowerShel
 ### Linux
 
 You can either [install PowerShell on Linux](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.2) and run the `run.ps1` file with PowerShell, or you can run `java -jar RiskriegBot-x.y.z.jar` in the terminal if you do not want to install PowerShell.
+
+## Inviting the bot
+
+In order to invite the bot, you need the application ID from earlier.
+<br>
+Invite link: `https://discord.com/api/oauth2/authorize?client_id=APPLICATION_ID&permissions=0&scope=bot%20applications.commands`
+<br>
+You need to replace `APPLICATION_ID` with the application ID from earlier.
+<br>
+Once you've done that, copy the link and paste it into your browser. You will then be able to invite the bot to any servers you own.
