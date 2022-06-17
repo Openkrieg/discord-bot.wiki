@@ -35,9 +35,9 @@ Once you've done that, follow these steps:
 4. Inside this file, replace `TOKEN` with the bot token you copied earlier. Do not erase the quotes around it.
 5. Copy the application ID from earlier and replace `CLIENT_ID` with the application ID. Again, do not erase the quotes around it.
 6. Replace `OWNER_ID` with your Discord user ID. This is NOT Name#0000, it is an ID that looks similar to the application ID you just pasted above.
-6a. In order to find your user ID, go into the Discord client, go to User Settings, go to Advanced, turn on "Developer Mode", and then exit user settings.
-6b. Right-click on your username somewhere within Discord. This can be a message you sent, or the member sidebar in a server. Click "Copy ID". You now have your Discord user ID copied to your clipboard, and you can go back to step 6 and complete it.
-7. Save the `auth.json` file and exit.
+7. In order to find your user ID, go into the Discord client, go to User Settings, go to Advanced, turn on "Developer Mode", and then exit user settings.
+8. Right-click on your username somewhere within Discord. This can be a message you sent, or the member sidebar in a server. Click "Copy ID". You now have your Discord user ID copied to your clipboard, and you can go back to step 6 and complete it.
+9. Save the `auth.json` file and exit.
 
 In order to register the bot commands with Discord, follow these steps after following the steps above:
 1. Go to the `res/config/bot/` directory.
