@@ -58,7 +58,7 @@ You can either [install PowerShell on Linux](https://docs.microsoft.com/en-us/po
 
 In order to invite the bot, you need the application ID from earlier.
 <br>
-Invite link: `https://discord.com/api/oauth2/authorize?client_id=APPLICATION_ID&permissions=0&scope=bot%20applications.commands`
+Invite link: `https://discord.com/api/oauth2/authorize?client_id=APPLICATION_ID&permissions=0&scope=bot+applications.commands`
 <br>
 You need to replace `APPLICATION_ID` with the application ID from earlier.
 <br>
