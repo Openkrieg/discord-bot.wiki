@@ -61,7 +61,11 @@ In order to invite the bot, go back to the Discord developer portal page, then f
 2. Click on "URL Generator" on the left side.
 3. Under "Scopes" check "bot".
 4. Under "Scopes" check "applications.commands".
-5. Under "Bot Permissions" check the following: Read Messages/View Channels, Send messages, Send Messages in Threads, Use Slash Commands
+5. Under "Bot Permissions" check the following:
+   * Read Messages/View Channels
+   * Send Messages
+   * Send Messages in Threads
+   * Use Slash Commands
 6. Go down to "Generated URL" and click "Copy".
 
 You can then paste that link into your browser and invite the bot to any servers you own.
