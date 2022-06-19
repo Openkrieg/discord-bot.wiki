@@ -65,6 +65,7 @@ In order to invite the bot, go back to the Discord developer portal page, then f
    * Read Messages/View Channels
    * Send Messages
    * Send Messages in Threads
+   * Attach Files
    * Use Slash Commands
 6. Go down to "Generated URL" and click "Copy".
 
