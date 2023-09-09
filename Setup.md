@@ -10,17 +10,16 @@ You can download the JDK from your preferred vendor via the [Adoptium Marketplac
 
 ## Setup with Discord
 
-You will need to create a new application and register it as a bot with Discord. In order to do that, go to the [Developers](https://discord.com/developers/docs/intro) section of the Discord website. You can do this manually by going to the Discord website, scrolling to the bottom, and clicking "Developers" in the footer area. Make sure you are signed in before doing this.
+You will need to create a new application and register it as a bot with Discord. In order to do that, go to the [Developers](https://discord.com/developers/docs/intro) section of the Discord website. You can do this manually by going to the Discord website, scrolling to the bottom, and clicking "Developers" in the footer area, then clicking "Get Started" under "Apps" on the page it takes you to. Make sure you are signed in before doing this.
 
 Once there, follow these steps:
 1. Click "Applications" on the left side, near the top.
 2. On the right side near your avatar, click "New Application".
 3. Name it whatever you like and then click "Create".
 4. Make note of the "Application ID", you will need it later.
-5. On the left side, click "Bot", and then click "Add Bot" on the right side. Confirm your choice. If it says that too many users have that name, just change the name and try again.
+5. On the left side, click "Bot". You can set the name and avatar here.
 6. Click "Reset token" and confirm your choice.
-7. Click "Copy" and either paste it in a temporary notepad, or keep it in your clipboard for the next step. You cannot view the token again once you leave this page. Additionally, do not share this token with anyone.
-8. Optionally, you can give your bot an avatar on the "Bot" page, or change its name.
+7. Click "Copy" in order to copy the token and either paste it in a temporary notepad, or keep it in your clipboard for the next step. **You cannot view the token again once you leave this page. Do not lose it. Do not share it.**
 
 Congratulations! You've made a bot. Now you need to set some things up locally.
 
@@ -52,7 +51,7 @@ Right-click the `run.ps1` file in the main directory and hit "Run with PowerShel
 
 ### Linux
 
-You can either [install PowerShell on Linux](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.2) and run the `run.ps1` file with PowerShell, or you can run `java -jar RiskriegBot-x.y.z.jar` in the terminal if you do not want to install PowerShell.
+You can either [install PowerShell on Linux](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux) and run the `run.ps1` file with PowerShell, or you can run `java -jar RiskriegBot-x.y.z.jar` in the terminal if you do not want to install PowerShell.
 
 ## Inviting the bot
 
